@@ -1,168 +1,149 @@
-<!DOCT<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="Personal Link in Bio Template">
-  <title>Link in Bio | Tier 1 Template</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <title>Link in Bio | Tier 1 Minimal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <style>
+    /* ---------- RESET ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    /* ---------- GLOBAL ---------- */
     body {
-      font-family: 'Poppins', sans-serif;
-      margin: 0;
-      background: linear-gradient(135deg, #f9f9f9, #e0f7f4);
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(160deg, #ece9e6, #ffffff);
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 20px;
       min-height: 100vh;
+      color: #333;
     }
-    .container {
-      max-width: 420px;
-      width: 100%;
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(10px);
-      padding: 25px;
-      border-radius: 20px;
-      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+
+    .card {
+      width: 380px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      padding: 30px 25px;
       text-align: center;
     }
-    .profile-pic {
-      width: 130px;
-      height: 130px;
+
+    .avatar {
+      width: 110px;
+      height: 110px;
       border-radius: 50%;
-      background: url('https://via.placeholder.com/130') center/cover no-repeat;
-      margin: auto;
-      border: 4px solid #25d366;
-      box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+      background: url('https://via.placeholder.com/110') center/cover no-repeat;
+      margin: 0 auto 15px;
+      border: 3px solid #111;
     }
+
     h1 {
-      margin-top: 15px;
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       font-weight: 600;
-      color: #222;
+      margin-bottom: 6px;
     }
-    h2 {
-      font-size: 1rem;
-      font-weight: normal;
-      color: #666;
-      margin-top: 5px;
-    }
-    .location {
-      font-size: 0.9rem;
-      color: #444;
-      margin-bottom: 15px;
-    }
-    .about {
+
+    p.role {
       font-size: 0.95rem;
+      color: #777;
+      margin-bottom: 20px;
+    }
+
+    .bio {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin-bottom: 25px;
       color: #555;
-      margin: 15px 0;
-      line-height: 1.4;
     }
-    .btn {
+
+    .links a {
       display: block;
-      padding: 12px;
-      margin: 10px 0;
-      border-radius: 10px;
       text-decoration: none;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 8px;
       font-weight: 600;
-      background: #25d366;
-      color: white;
-      transition: all 0.3s ease;
+      background: #111;
+      color: #fff;
+      transition: background 0.3s ease;
     }
-    .btn:hover {
-      background: #20b857;
-      transform: scale(1.03);
+
+    .links a:hover {
+      background: #444;
     }
+
     .section {
-      margin-top: 20px;
+      margin-top: 25px;
       text-align: left;
     }
+
     .section h3 {
-      color: #111827;
-      font-size: 1.1rem;
+      font-size: 1rem;
       margin-bottom: 10px;
+      font-weight: 600;
     }
-    ul {
+
+    .section ul {
       list-style: none;
-      padding: 0;
     }
-    ul li {
-      background: rgba(37, 211, 102, 0.1);
-      padding: 8px 12px;
-      border-radius: 8px;
-      margin-bottom: 8px;
-      font-size: 0.95rem;
+
+    .section ul li {
+      font-size: 0.9rem;
+      background: #f5f5f5;
+      padding: 8px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
     }
+
     .testimonial {
-      font-style: italic;
-      background: rgba(245, 158, 11, 0.1);
-      padding: 12px;
-      border-radius: 10px;
-      border-left: 5px solid #f59e0b;
-      margin-top: 10px;
-    }
-    .socials {
       margin-top: 20px;
+      padding: 12px;
+      font-size: 0.9rem;
+      background: #fff8e1;
+      border-left: 4px solid #fbbf24;
+      border-radius: 6px;
+      font-style: italic;
     }
-    .socials a {
-      margin: 0 8px;
-      font-size: 1.3rem;
-      color: #25d366;
-      text-decoration: none;
-      transition: transform 0.3s;
-    }
-    .socials a:hover {
-      transform: scale(1.2);
-    }
+
     footer {
-      margin-top: 25px;
-      font-size: 0.8rem;
-      color: #666;
+      margin-top: 30px;
+      font-size: 0.75rem;
+      color: #999;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="profile-pic"></div>
+  <div class="card">
+    <div class="avatar"></div>
     <h1>Lorem Ipsum</h1>
-    <h2>Consectetur Adipiscing Elit</h2>
-    <p class="location">📍 Dolor Sit Amet</p>
-
-    <p class="about">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
+    <p class="role">Consectetur Adipiscing Elit</p>
+    <p class="bio">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eget mauris a urna volutpat varius.
     </p>
 
-    <!-- Action Buttons -->
-    <a class="btn" href="#">💬 Chat</a>
-    <a class="btn" href="#">📞 Call Now</a>
-    <a class="btn" href="#">✉ Email Me</a>
+    <!-- Links -->
+    <div class="links">
+      <a href="#">💬 Chat</a>
+      <a href="#">📞 Call</a>
+      <a href="#">✉ Email</a>
+    </div>
 
     <!-- Services -->
     <div class="section">
-      <h3>🩺 Services</h3>
+      <h3>🛠 Services</h3>
       <ul>
-        <li>Lorem ipsum dolor sit amet</li>
-        <li>Consectetur adipiscing elit</li>
+        <li>Lorem ipsum dolor sit</li>
+        <li>Amet consectetur elit</li>
       </ul>
     </div>
 
-    <!-- Testimonials -->
-    <div class="section">
-      <h3>💬 Testimonials</h3>
-      <div class="testimonial">"Lorem ipsum dolor sit amet, consectetur adipiscing elit."</div>
+    <!-- Testimonial -->
+    <div class="testimonial">
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
     </div>
 
-    <!-- Social Links -->
-    <div class="socials">
-      <a href="#" title="Facebook">🔵</a>
-      <a href="#" title="Instagram">📸</a>
-      <a href="#" title="LinkedIn">💼</a>
-    </div>
-
-    <footer>
-      &copy; 2025 Lorem Ipsum | All Rights Reserved
-    </footer>
+    <footer>&copy; 2025 Lorem Ipsum | Tier 1 Template</footer>
   </div>
 </body>
 </html>
